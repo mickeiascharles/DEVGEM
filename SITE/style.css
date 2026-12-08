@@ -335,6 +335,13 @@ code {
 }
 .social-row { display: flex; flex-wrap: wrap; gap: 10px; }
 
+/* ---------- Avaliação ---------- */
+.avaliacao { display: grid; grid-template-columns: 1.1fr 1fr; gap: 20px; align-items: start; }
+.avaliacao-chart { padding: 16px; margin: 0; }
+.avaliacao-chart img { width: 100%; display: block; border-radius: 12px; }
+.avaliacao-stats { display: grid; gap: 20px; }
+.stat-card h3 { font-size: 1.7rem; margin-bottom: 6px; }
+
 /* ---------- Footer ---------- */
 .footer {
   text-align: center; padding: 48px 24px;
@@ -356,6 +363,7 @@ code {
   .instructor { grid-template-columns: 1fr; }
   .instructor-photo { max-width: 320px; }
   .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+  .avaliacao { grid-template-columns: 1fr; }
 }
 @media (max-width: 560px) {
   .navbar { gap: 10px; }
