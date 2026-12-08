@@ -255,7 +255,7 @@ code {
 /* ---------- Galeria ---------- */
 .gallery-grid {
   display: grid; grid-template-columns: repeat(3, 1fr);
-  grid-auto-rows: 200px; gap: 16px;
+  grid-auto-rows: 220px; gap: 16px;
 }
 .photo-slot {
   position: relative; border: 2px solid var(--black); border-radius: 16px;
@@ -263,6 +263,7 @@ code {
   cursor: zoom-in;
 }
 .photo-slot.span-2 { grid-column: span 2; }
+.photo-slot.tall { grid-row: span 2; }
 .photo-slot img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .photo-placeholder {
   position: absolute; inset: 0; display: none;
@@ -363,6 +364,7 @@ code {
   .instructor { grid-template-columns: 1fr; }
   .instructor-photo { max-width: 320px; }
   .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+  .photo-slot.tall { grid-row: span 1; }
   .avaliacao { grid-template-columns: 1fr; }
 }
 @media (max-width: 560px) {
